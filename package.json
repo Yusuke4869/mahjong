@@ -38,7 +38,7 @@
   },
   "packageManager": "yarn@4.19.0",
   "volta": {
-    "node": "24.22.3"
+    "node": "24.23.0"
   },
   "devDependencies": {
     "@trivago/prettier-plugin-sort-imports": "^6.0.0",
